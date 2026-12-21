@@ -20,7 +20,7 @@ func cnNum(n int) string {
 	}
 	return s
 }
-
+haha
 // cnProduct 把乘积转成汉字；小于 10 的口诀中间加"得"，10 读作"一十"
 func cnProduct(n int) string {
 	if n < 10 {
