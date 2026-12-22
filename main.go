@@ -31,7 +31,6 @@ func cnProduct(n int) string {
 	}
 	return cnNum(n)
 }
-
 func main() {
 	for i := 1; i <= 9; i++ {
 		for j := 1; j <= i; j++ {
@@ -39,4 +38,5 @@ func main() {
 		}
 		fmt.Println()
 	}
+	fmt.Println(numToChinese(78034782))
 }
